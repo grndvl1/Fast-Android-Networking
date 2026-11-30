@@ -1,4 +1,4 @@
 jdk:
   - openjdk11
 install:
-  - ./gradlew publishToMavenLocal
+  - ./gradlew publishToMavenLocal -Pversion=$VERSION

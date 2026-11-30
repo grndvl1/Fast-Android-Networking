@@ -32,12 +32,10 @@ buildscript {
 
 allprojects {
     group = 'com.github.grndvl1.Fast-Android-Networking'
-    version = rootProject.version
+    version = '1.0.13'
     repositories {
-        mavenLocal()
         google()
         mavenCentral()
-        maven { url 'https://jitpack.io' }
         jcenter()
     }
 }

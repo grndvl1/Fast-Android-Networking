@@ -54,15 +54,9 @@ afterEvaluate {
         publications {
             release(MavenPublication) {
                 from components.release
-                groupId = 'com.github.grndvl1'
-                artifactId = 'android-networking'
-                version = (project.hasProperty('version') && project.version != 'unspecified') ? project.version : (System.getenv('VERSION') ?: '1.0.12')
-            }
-            releaseFull(MavenPublication) {
-                from components.release
                 groupId = 'com.github.grndvl1.Fast-Android-Networking'
                 artifactId = 'android-networking'
-                version = (project.hasProperty('version') && project.version != 'unspecified') ? project.version : (System.getenv('VERSION') ?: '1.0.12')
+                version = rootProject.version
             }
         }
     }

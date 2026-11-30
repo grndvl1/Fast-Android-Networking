@@ -34,8 +34,10 @@ allprojects {
     group = 'com.github.grndvl1.Fast-Android-Networking'
     version = rootProject.version
     repositories {
+        mavenLocal()
         google()
         mavenCentral()
+        maven { url 'https://jitpack.io' }
         jcenter()
     }
 }

@@ -31,6 +31,8 @@ buildscript {
 }
 
 allprojects {
+    group = 'com.github.grndvl1.Fast-Android-Networking'
+    version = rootProject.version
     repositories {
         google()
         mavenCentral()
@@ -44,10 +46,10 @@ task clean(type: Delete) {
 
 ext {
     // App tools version
-    compileSdkVersion = 27
+    compileSdkVersion = 33
     minSdkVersion = 14
-    targetSdkVersion = 27
-    buildToolsVersion = "27.0.3"
+    targetSdkVersion = 33
+    buildToolsVersion = "33.0.0"
 
     // App dependencies versions
     okHttp3Version = "3.10.0"

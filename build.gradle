@@ -31,7 +31,7 @@ buildscript {
 
 allprojects {
     group = 'com.github.grndvl1.Fast-Android-Networking'
-    version = '1.0.14'
+    version = '1.0.15'
     repositories {
         google()
         mavenCentral()

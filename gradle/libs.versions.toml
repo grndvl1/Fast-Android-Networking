@@ -1,0 +1,14 @@
+[versions]
+appcompatV7 = "28.0.0"
+gradle = "9.5.3"
+jacksonDatabind = "2.23.0"
+junit = "4.13.2"
+mockwebserver = "5.5.1"
+compileSdk = "37"
+
+[libraries]
+appcompat-v7 = { group = "com.android.support", name = "appcompat-v7", version.ref = "appcompatV7" }
+gradle = { group = "com.android.tools.build", name = "gradle", version.ref = "gradle" }
+jackson-databind = { group = "com.fasterxml.jackson.core", name = "jackson-databind", version.ref = "jacksonDatabind" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+mockwebserver = { group = "com.squareup.okhttp3", name = "mockwebserver", version.ref = "mockwebserver" }

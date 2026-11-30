@@ -18,7 +18,7 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion rootProject.ext.compileSdkVersion
+    compileSdkVersion libs.versions.compileSdk.get().toInteger()
     buildToolsVersion rootProject.ext.buildToolsVersion
 
     defaultConfig {
@@ -31,14 +31,16 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+    namespace 'com.rxsampleapp'
 }
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
-    testImplementation "junit:junit:$rootProject.ext.jUnitVersion"
-    implementation "com.android.support:appcompat-v7:$rootProject.ext.supportAppCompatVersion"
+    testImplementation libs.junit
+    androidTestImplementation libs.junit
+    implementation libs.appcompat.v7
     implementation project(':rx-android-networking')
 }

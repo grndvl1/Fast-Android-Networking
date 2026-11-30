@@ -16,8 +16,7 @@
   ~    limitations under the License.
   -->
 
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.networking">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
@@ -39,10 +38,18 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".ImageGridActivity"></activity>
-        <activity android:name=".ApiTestActivity"></activity>
-        <activity android:name=".OkHttpResponseTestActivity"></activity>
-        <activity android:name=".WebSocketActivity"></activity>
+        <activity
+            android:name=".ImageGridActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ApiTestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OkHttpResponseTestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WebSocketActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

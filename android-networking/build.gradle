@@ -54,6 +54,13 @@ afterEvaluate {
         publications {
             release(MavenPublication) {
                 from components.release
+                groupId = 'com.github.grndvl1'
+                artifactId = 'android-networking'
+            }
+            releaseFull(MavenPublication) {
+                from components.release
+                groupId = 'com.github.grndvl1.Fast-Android-Networking'
+                artifactId = 'android-networking'
             }
         }
     }

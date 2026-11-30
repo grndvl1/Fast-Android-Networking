@@ -15,4 +15,5 @@
  *    limitations under the License.
  */
 
+rootProject.name = 'Fast-Android-Networking'
 include ':app', ':android-networking', ':rx-android-networking', ':rxsampleapp', ':jackson-android-networking', ':rx2-android-networking', ':rx2sampleapp'
